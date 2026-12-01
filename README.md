@@ -56,3 +56,18 @@ git push origin <tên-nhánh>
 | `main` | Cấu trúc dự án ban đầu | 🟢 Completed |
 | `lab-01` | Lab 01 | ⏳ In Progress |
 | `lab-02` | Lab 02 | ⏳ Pending |
+| `vlsc-ai-notes-lab07` | Lab 07 – Room Database & Coroutines Flow | 🟢 Completed |
+
+---
+
+## 📝 Lab 07 – Room Database & Coroutines Flow
+
+- **Chức năng:**
+  - Quản lý Ghi chú (Note): Thêm, Xóa, Sửa
+  - Hiển thị danh sách Ghi chú realtime bằng RecyclerView + StateFlow + ViewModel
+  - Lưu trữ dữ liệu bền vững bằng Room Persistence Library
+- **Công nghệ & Thư viện:**
+  - Room 2.6.1 + KSP (Kotlin Symbol Processing)
+  - MVVM Architecture (Entity, DAO, Database, Repository, ViewModel, UI)
+  - Coroutines Flow & StateFlow
+  - ViewBinding, RecyclerView, Material 3
