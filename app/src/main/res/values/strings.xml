@@ -8,4 +8,8 @@
     <string name="label_description">Mô tả sản phẩm</string>
     <string name="error_network_prefix">Lỗi mạng: %1$s</string>
     <string name="btn_retry">Thử lại</string>
+    <string name="search_hint">Tìm kiếm sản phẩm...</string>
+    <string name="sort_default">Mặc định</string>
+    <string name="sort_price_asc">Giá: Thấp -> Cao</string>
+    <string name="sort_price_desc">Giá: Cao -> Thấp</string>
 </resources>
