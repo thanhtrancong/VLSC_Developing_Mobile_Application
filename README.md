@@ -64,11 +64,9 @@ vn.edu.vlu.k.cntt.lab6_retrofit_api_mssv/
 
 ## 📸 Minh chứng Hình ảnh (Screenshots)
 
-*(Vui lòng chèn ảnh chụp màn hình ứng dụng tại đây)*
-
-| Danh sách sản phẩm | Trạng thái Lỗi Mạng |
-| :---: | :---: |
-| ![Product List](screenshots/product_list.png) | ![Network Error](screenshots/error_state.png) |
+| Trạng thái Đang tải (Loading) | Danh sách Sản phẩm (Success) | Trạng thái Lỗi Mạng & Thử lại |
+| :---: | :---: | :---: |
+| ![Loading State](screenshots/lab6_loading.png) | ![Success State](screenshots/lab6_success.png) | ![Error State](screenshots/lab6_error_retry.png) |
 
 ---
 
