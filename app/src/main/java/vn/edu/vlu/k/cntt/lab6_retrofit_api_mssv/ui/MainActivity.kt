@@ -2,7 +2,6 @@ package vn.edu.vlu.k.cntt.lab6_retrofit_api_mssv.ui
 
 import android.os.Bundle
 import android.view.View
-import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
@@ -20,7 +19,7 @@ class MainActivity : AppCompatActivity() {
     private val viewModel: ProductViewModel by viewModels()
 
     private val productAdapter = ProductAdapter { product ->
-        Toast.makeText(this, product.title, Toast.LENGTH_SHORT).show()
+        startActivity(DetailActivity.newIntent(this, product.id))
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

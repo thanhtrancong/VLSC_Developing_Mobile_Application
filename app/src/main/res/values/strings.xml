@@ -1,7 +1,11 @@
 <resources>
     <string name="app_name">Lab6_Retrofit_API_MSSV</string>
+    <string name="title_activity_detail">Chi tiết sản phẩm</string>
     <string name="product_price">$%1$.2f</string>
     <string name="product_image_desc">Ảnh minh họa sản phẩm %1$s</string>
+    <string name="product_rating_format">★ %1$.1f (%2$d đánh giá)</string>
+    <string name="product_category_format">DANH MỤC: %1$s</string>
+    <string name="label_description">Mô tả sản phẩm</string>
     <string name="error_network_prefix">Lỗi mạng: %1$s</string>
     <string name="btn_retry">Thử lại</string>
 </resources>
