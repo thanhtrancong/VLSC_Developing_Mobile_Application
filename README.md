@@ -54,5 +54,11 @@ git push origin <tên-nhánh>
 | Nhánh (Branch) | Bài Thực Hành | Trạng Thái |
 | :--- | :--- | :--- |
 | `main` | Cấu trúc dự án ban đầu | 🟢 Completed |
-| `lab-01` | Lab 01 | ⏳ In Progress |
-| `lab-02` | Lab 02 | ⏳ Pending |
+| `lab-01` | Lab 01 - Làm quen Android Studio, Kotlin & Jetpack Compose cơ bản | ⏳ Pending |
+| `lab-02` | Lab 02 - Xây dựng giao diện Material 3 & Quản lý State | ⏳ Pending |
+| `lab-03` | Lab 03 - Điều hướng (Navigation) & Danh sách dữ liệu | ⏳ Pending |
+| `lab-04` | Lab 04 - Kết nối API & Xử lý bất đồng bộ (Coroutines / Retrofit) | ⏳ Pending |
+| `lab-05` | Lab 05 - Tích hợp ML Kit (Nhận diện văn bản / Hình ảnh) | ⏳ Pending |
+| `lab-06` | Lab 06 - Tích hợp Firebase AI Logic / Gemini API cơ bản | ⏳ Pending |
+| `lab-07` | Lab 07 - Lưu trữ dữ liệu cục bộ (Room / DataStore) & Lịch sử hội thoại | ⏳ Pending |
+| `feature/lab08-ai-chatbot` | Lab 08 - Xây dựng ứng dụng AI Chatbot hoàn chỉnh | 🟢 Completed |
